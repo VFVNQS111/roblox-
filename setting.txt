@@ -1,0 +1,95 @@
+local System = {}
+local RunService = game:GetService("RunService")
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+-- CONFIGURAIONS --
+
+System.NotAuthorizedError = "You are not eligible to wear this uniform!"
+System.DefaultSet = "Civilian"
+
+System.Clothings = {
+
+	["Casual"] = {	-- CATEGORY NAME
+		LayoutOrder = "b", -- alphabetical order, basically "a" will be on the top of the list.
+		Sets = {
+
+			["Army & Border Force - W/o Pith Helmet"] = {
+				LayoutOrder = "a", -- alphabetical order, basically "a" will be on the top of the list.
+
+				-- THE ORDER OF THE SETS ARE IMPORTANT, THE LAST SET ON THE LIST WILL BE THE PRIORITY!
+
+				{
+					Group = {
+						GroupId = 11329100;12809138, -- GROUP ID [integer], OTHERWISE PUT FALSE IF YOU WANT TO DISABLE
+						RankIdMin = 1,	-- MINIMUM GROUP RANK ID [number] IF (GroupId) IS NOT FALSE
+						RankIdMax = 13,	-- MAXIMUM GROUP RANK ID [number] IF (GroupId) IS NOT FALSE (Number must be higher than RankIdMin)
+					},
+
+					Team = {
+						Enabled = false,
+						TeamName = "MP"
+					},
+					
+					UserId = {1178883638,319249075,482087564,1642229224
+						,
+					},
+
+					ShirtId = "rbxassetid://8321701106",	-- SHIRT TEMPLATE [string], OTHERWISE PUT FALSE IF YOU DO NOT WANT TO CHANGE SHIRT ID
+					PantsId = "rbxassetid://7877089747", 	-- PANTS TEMPLATE [string], OTHERWISE PUT FALSE IF YOU DO NOT WANT TO CHANGE SHIRT ID
+
+					CustomMorphs = {
+					},
+
+					ExtraFunction = function(player, character, isClient, changesMade)	-- ONLY MODIFY IF YOU KNOW SCRIPTING, THIS FUNCTION RUNS FOR CUSTOMIZATION
+
+					end,
+
+					DeleteAccessories = true,	-- IF YOU WANT THE ACCESSORIES OF THE PLAYER TO BE DELETED
+
+				},
+				
+				
+			},
+			["Army & Border Force - Pith Helmet"] = {
+				LayoutOrder = "b", -- alphabetical order, basically "a" will be on the top of the list.
+
+				-- THE ORDER OF THE SETS ARE IMPORTANT, THE LAST SET ON THE LIST WILL BE THE PRIORITY!
+
+				{
+					Group = {
+						GroupId = 11329100;12809138, -- GROUP ID [integer], OTHERWISE PUT FALSE IF YOU WANT TO DISABLE
+						RankIdMin = 1,	-- MINIMUM GROUP RANK ID [number] IF (GroupId) IS NOT FALSE
+						RankIdMax = 13,	-- MAXIMUM GROUP RANK ID [number] IF (GroupId) IS NOT FALSE (Number must be higher than RankIdMin)
+					},
+
+					Team = {
+						Enabled = false,
+						TeamName = "MP"
+					},
+
+					UserId = {1178883638,319249075,482087564,1642229224
+						,
+					},
+
+					ShirtId = "rbxassetid://8321701106",	-- SHIRT TEMPLATE [string], OTHERWISE PUT FALSE IF YOU DO NOT WANT TO CHANGE SHIRT ID
+					PantsId = "rbxassetid://7877089747", 	-- PANTS TEMPLATE [string], OTHERWISE PUT FALSE IF YOU DO NOT WANT TO CHANGE SHIRT ID
+
+					CustomMorphs = {
+						"LQPith"
+					},
+
+					ExtraFunction = function(player, character, isClient, changesMade)	-- ONLY MODIFY IF YOU KNOW SCRIPTING, THIS FUNCTION RUNS FOR CUSTOMIZATION
+
+					end,
+
+					DeleteAccessories = true,	-- IF YOU WANT THE ACCESSORIES OF THE PLAYER TO BE DELETED
+
+				},
+
+
+			},
+			["Army & Border Force - Officer"] = {
+				LayoutOrder = "c", -- alphabetical order, basically "a" will be on the top of the list.
+
+				
